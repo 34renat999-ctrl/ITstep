@@ -159,13 +159,14 @@ int main()
 	int size = 4;
 	int size2 = 3;
 	list* LIST = new list[size];
-	ReadFromFile(LIST, size);
-	Numbers* number = new Numbers[size2];
-	number->ReadFromFile(number, size2);
+	int	 size2 = 0;
+	Numbers* number = nullptr;
+
+	Numbers::ReadFromFile(number, size2);
+
 	number->Fill();
 	number->Show();
 
 	delete[] LIST;
-	delete[] number;
 }
 
