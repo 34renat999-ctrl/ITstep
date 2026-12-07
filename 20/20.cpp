@@ -1,9 +1,7 @@
 #include <iostream>
 #include <fstream>
 using namespace std;
-
-const char* FILENAME = "C://shopping_list.txt";
-
+const char* FILENAME = "C:/Users/Admin/Documents/shopping_list.txt";
 struct list
 {
     char one[50];
@@ -80,7 +78,7 @@ void ReadFromFile(list*& LIST, int& size) {
         idx++;
     }
 }
-const char* FILENAME2 = "C://numbers.txt";
+const char* FILENAME2 = "C:/Users/Admin/Documents/numbers.txt";
 
 struct Numbers
 {
@@ -101,12 +99,17 @@ struct Numbers
 	void SaveToFile()
 	{
 		ofstream out(FILENAME2, ios_base::app);
-		out << number1;
-		out << ":";
-		out << number2;
-		out << ":";
-		out << number3;
-		out << "|";
+
+		if (!out.is_open())
+		{
+			cout << "Error: Could not open the file!" << endl;
+			return;
+		}
+
+		out << number1 << ":";
+		out << number2 << ":";
+		out << number3 << "|";
+
 		out.close();
 	}
 	void FillFromFile(int number1F, int number2F, int number3F)
@@ -115,7 +118,7 @@ struct Numbers
 		number2 = number2F;
 		number3 = number3F;
 	}
-	void ReadFromFile(Numbers*& number, int& size2) {
+	static void ReadFromFile(Numbers*& number, int& size2) {
 		ifstream file_in(FILENAME2, ios_base::in);
 
 		char buff1[250], buff2[250], buff3[250];
@@ -157,7 +160,6 @@ int main()
 	l.Show();
 
 	int size = 4;
-	int size2 = 3;
 	list* LIST = new list[size];
 	int	 size2 = 0;
 	Numbers* number = nullptr;
@@ -167,6 +169,8 @@ int main()
 	number->Fill();
 	number->Show();
 
+	delete[] number;
+
 	delete[] LIST;
-}
+	}
 
