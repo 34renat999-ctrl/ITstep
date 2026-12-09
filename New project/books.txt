@@ -1,0 +1,10 @@
+[1] Name: 1984 | Author: George Orwell | Publisher: Secker & Warburg | Genre: Dystopia | Year: 1949 | Price: 320
+[2] Name: Animal Farm | Author: George Orwell | Publisher: Secker & Warburg | Genre: Satire | Year: 1945 | Price: 240
+[3] Name: The Hobbit | Author: J.R.R. Tolkien | Publisher: Allen & Unwin | Genre: Fantasy | Year: 1937 | Price: 450
+[4] Name: Dune | Author: Frank Herbert | Publisher: Chilton Books | Genre: Sci-Fi | Year: 1965 | Price: 510
+[5] Name: To Kill a Mockingbird | Author: Harper Lee | Publisher: J.B. Lippincott & Co. | Genre: Drama | Year: 1960 | Price: 380
+[6] Name: The Great Gatsby | Author: F. Scott Fitzgerald | Publisher: Charles Scribner's Sons | Genre: Classic | Year: 1925 | Price: 290
+[7] Name: Fahrenheit 451 | Author: Ray Bradbury | Publisher: Ballantine Books | Genre: Dystopia | Year: 1953 | Price: 310
+[8] Name: Fahrenheit-182 | Author: Mark Hoppus | Publisher:  Dey Street Books | Genre: Music biography | Year: 2025 | Price: 350
+[9] Name: The Witcher: The Last Wish | Author: Andrzej Sapkowski | Publisher: superNOWA | Genre: Fantasy | Year: 1993 | Price: 420
+[10] Name: Foundation | Author: Isaac Asimov | Publisher: Gnome Press | Genre: Sci-Fi | Year: 1951 | Price: 390

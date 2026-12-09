@@ -1,8 +1,10 @@
 #include <iostream>
 #include <string>
+#include <fstream>
 #include <limits>
 
 using namespace std;
+const char* FILENAME = "books.txt";
 
 struct Book {
     string title;
@@ -11,6 +13,44 @@ struct Book {
     string genre;
     int year;
     int price;
+
+    static void SaveToFile(const Book books[], int size)
+    {
+        ofstream out(FILENAME);
+
+        for (int i = 0; i < size; ++i) {
+            out << "[" << i + 1 << "] "
+                << "Name: " << books[i].title
+                << " | Author: " << books[i].author
+                << " | Publisher: " << books[i].publisher
+                << " | Genre: " << books[i].genre
+                << " | Year: " << books[i].year
+                << " | Price: " << books[i].price << endl;
+        }
+
+        out.close();
+        
+    }
+
+    static void ReadAndShow()
+    {
+        ifstream file_in(FILENAME);
+        
+
+        
+        string line;
+
+        while (getline(file_in, line))
+        {
+            if (!line.empty()) {
+                cout << line << endl;
+            }
+        }
+
+        file_in.close();
+    }
+
+ 
 };
 
 
@@ -150,6 +190,7 @@ int main() {
         cout << "4. Names\n";
         cout << "5. Publishers\n";
         cout << "6. Genres\n";
+		cout << "7. Work with file\n";
         cout << "0. Exit\n";
         cout << "Waiting for input: ";
 
@@ -188,7 +229,13 @@ int main() {
             getline(cin, query);
             SearchByGenre(library, SIZE, query);
             break;
+        case 7:
+            Book::SaveToFile(library, SIZE);
+            break;
 
+        case 8:
+            Book::ReadAndShow();
+            break;
         case 0:
             cout << "Exiting" << endl;
             break;
